@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "1znUj24TcmQ=",
+  "success": true,
+  "projectFilePath": "F:\\Projet_C#\\DossierPatients\\DossierPatients.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Moi\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.2\\microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\Moi\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.3\\microsoft.extensions.logging.abstractions.8.0.3.nupkg.sha512",
+    "C:\\Users\\Moi\\.nuget\\packages\\pdfsharp\\6.2.4\\pdfsharp.6.2.4.nupkg.sha512"
+  ],
+  "logs": []
+}

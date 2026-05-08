@@ -1,6 +1,4 @@
 ﻿using System.Diagnostics;
-using System.Windows.Forms;
-using static System.Windows.Forms.VisualStyles.VisualStyleElement;
 
 namespace DossierPatients
 {
@@ -99,7 +97,7 @@ namespace DossierPatients
                 if (System.IO.File.Exists(cheminFichier) && cheminFichier.EndsWith(".pdf", StringComparison.OrdinalIgnoreCase))
                 {
                     // Copier le mot de passe dans le presse-papiers
-                    Clipboard.SetText(_sPassword); 
+                    Clipboard.SetText(_sPassword);
 
                     try
                     {

@@ -70,7 +70,7 @@
             BtParametre.Text = "Paramètres";
             BtParametre.TextImageRelation = TextImageRelation.ImageAboveText;
             BtParametre.UseVisualStyleBackColor = true;
-            BtParametre.Visible = false;
+            BtParametre.Click += BtParametre_Click;
             // 
             // label1
             // 

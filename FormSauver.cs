@@ -1,5 +1,4 @@
-﻿using System.Windows.Forms;
-using PdfSharp.Pdf;
+﻿using PdfSharp.Pdf;
 using PdfSharp.Pdf.IO;
 using PdfSharp.Pdf.Security;
 
@@ -12,7 +11,7 @@ namespace DossierPatients
         private readonly string _sPassword;
         private readonly string _sChemin;
         private readonly string[] _nomsDossiers;
-        
+
 
         public FormSauver(string sNomPatient, string sPrenomPatient, string sPassword, string sChemin, string[] nomsDossiers)
         {

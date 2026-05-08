@@ -31,3 +31,5 @@ F:\Projet_C#\DossierPatients\bin\Debug\net10.0-windows\PdfSharp.System.dll
 F:\Projet_C#\DossierPatients\bin\Debug\net10.0-windows\PdfSharp.WPFonts.dll
 F:\Projet_C#\DossierPatients\bin\Debug\net10.0-windows\PdfSharp.dll
 F:\Projet_C#\DossierPatients\obj\Debug\net10.0-windows\DossierPatients.FormRead.resources
+F:\Projet_C#\DossierPatients\bin\Debug\net10.0-windows\DossierPatients.dll.config
+F:\Projet_C#\DossierPatients\obj\Debug\net10.0-windows\DossierPatients.FormParam.resources

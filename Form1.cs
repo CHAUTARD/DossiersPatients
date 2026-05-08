@@ -1,6 +1,5 @@
 using System.Reflection;
 using System.Security.Cryptography;
-using System.Threading.Channels;
 
 namespace DossierPatients
 {
@@ -27,6 +26,7 @@ namespace DossierPatients
 
         // Variable pour stocker le chemin d'accès au dossier du patient
         public static string _Chemin = "xXx";
+        internal static string _sDisque = Properties.Settings.Default.Disque;
 
         public static string SPrenomPatient { get => sPrenomPatient; set => sPrenomPatient = value; }
 
@@ -50,7 +50,7 @@ namespace DossierPatients
         private void BtFind_Click(object sender, EventArgs e)
         {
             // Formate le numéro pour qu'il ait toujours 6 chiffres, en ajoutant des zéros au début si nécessaire
-            string  ? chaine = TbNumero.Text;
+            string? chaine = TbNumero.Text;
             chaine = int.Parse(chaine).ToString("D6");
 
             // Affiche la chaîne formatée dans la TextBox
@@ -65,7 +65,7 @@ namespace DossierPatients
             TbReturn.Clear();
 
             // Création du répertoire de base s'il n'existe pas
-            _Chemin = Path.Combine("F:", "Dossiers_Patients");
+            _Chemin = Path.Combine(_sDisque, "Dossiers_Patients");
             if (!Directory.Exists(_Chemin))
             {
                 Directory.CreateDirectory(_Chemin);
@@ -74,7 +74,7 @@ namespace DossierPatients
 
             // Construction du chemin d'accès au dossier
             _Chemin = Path.Combine(
-                "F:", 
+                _sDisque,
                 "Dossiers_Patients",
                 partie1,
                 partie2,
@@ -90,7 +90,7 @@ namespace DossierPatients
             {
                 TbReturn.Text += " Le répertoire n'existe pas." + Environment.NewLine;
 
-                _Chemin = Path.Combine("F:", "Dossiers_Patients", partie1);
+                _Chemin = Path.Combine(_sDisque, "Dossiers_Patients", partie1);
                 if (!Directory.Exists(_Chemin))
                 {
                     Directory.CreateDirectory(_Chemin);
@@ -227,9 +227,15 @@ namespace DossierPatients
         private void BtSauver_Click(object sender, EventArgs e)
         {
             // Implémentation de la sauvegarde des données du patient
-            FormSauver formSauver = new FormSauver(_sNomPatient, SPrenomPatient, LbClipboard.Text, _Chemin, _nomsDossiers );
+            FormSauver formSauver = new FormSauver(_sNomPatient, SPrenomPatient, LbClipboard.Text, _Chemin, _nomsDossiers);
 
             formSauver.ShowDialog();
+        }
+
+        private void BtParametre_Click(object sender, EventArgs e)
+        {
+            FormParam formParam = new FormParam();
+            formParam.ShowDialog();
         }
     }
 }
